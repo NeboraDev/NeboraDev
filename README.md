@@ -1,7 +1,7 @@
 ## Hey There!
 *preview of a personal project I'm working on.*
 <img width="1400" height="349" alt="doko_showcase" src="https://github.com/user-attachments/assets/47d500d6-4eab-42d4-8fb0-849a9ee35d70" />
-My name is Nebora, and I am a software developer specialized in game development. I'm open to collaborative projects, and will use AI if necessary, though preferably, enjoy projects with limited to no AI usage if possible. I'm passionate about programming, and am happy to work and learn on anything new!
+My name is Nebora, and I am a software developer specialized in game development. I'm open to collaborative projects, and will use AI if necessary. though preferably, enjoy projects with limited to no AI usage if possible. I'm passionate about programming, and am happy to work and learn on anything new!
 
 <!--
 **NeboraDev/NeboraDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
